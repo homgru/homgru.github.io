@@ -13,17 +13,6 @@
 @media(max-width:690px){:root{--side:22px}.sitehead{height:65px}.nav{gap:13px}.brand{font-size:27px}.mark{width:21px;height:21px}.navlinks{gap:15px;font-size:12px}.navlinks a:last-child{display:none}.hero-main{min-height:auto;display:flex;flex-direction:column;align-items:stretch;gap:32px;padding-block:44px 68px}.hero-copy{padding:0}.product-name{margin-bottom:20px;font-size:14px}.hero h1{font-size:clamp(43px,10.6vw,60px);margin-bottom:18px;text-wrap:initial}.hero p{max-width:355px;font-size:15px}.actions{margin-top:24px}.meta{margin-top:13px}.device-stage{padding:0 3px}.desk-monitor{width:108%;max-width:calc(100vw - 6px)}.screen-play{width:22px;height:22px}.screen-play:after{font-size:8px}.film-caption{font-size:9px}.device-note{bottom:-18px;font-size:9px}.hero-bottom .wrap{font-size:11px}.section-head{display:block;margin-bottom:24px}.section-head p{margin-top:12px}.products{grid-template-columns:1fr;gap:26px}.product-info h3{font-size:23px}.updates-grid{grid-template-columns:1fr;gap:22px}.release{grid-template-columns:80px 1fr;gap:10px}.footrow{display:block;margin-bottom:28px}.footnav{margin-top:24px}.footbottom{align-items:start;flex-direction:column;gap:8px}.prototype-note{text-align:left}.sitefoot{padding:32px 0 23px}}
 @media(max-width:350px){:root{--side:16px}.navlinks{gap:12px}.hero h1{font-size:40px}.actions{gap:13px}.product-info h3{font-size:20px}.primary{padding-inline:12px;gap:10px}.state{font-size:10px}.hero-bottom .wrap{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* Optional analytics */
-.footnav{flex-wrap:wrap;align-items:center;row-gap:12px}
-#analytics-settings{padding:0;border:0;background:none;color:inherit;font:inherit}
-#analytics-choice{position:sticky;bottom:0;z-index:25;background:#fff;border-top:1px solid var(--line);box-shadow:0 -3px 22px #17171b08;padding:14px 0 calc(14px + env(safe-area-inset-bottom,0px))}
-#analytics-choice .wrap{display:flex;gap:12px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-#analytics-choice p{font-size:14px;line-height:1.55;word-break:keep-all;flex:1 1 360px}
-#analytics-choice div[role=group]{display:flex;gap:10px}
-#analytics-choice button{font-size:14px;color:var(--ink);background:#fff;border:1px solid #bdbdc3;border-radius:7px;min-height:44px;padding:8px 18px}
-#analytics-choice button:hover,#analytics-choice button[aria-pressed=true]{background:#eeeef0;border-color:var(--ink)}
-@media(max-width:600px){#analytics-choice div[role=group]{width:100%}#analytics-choice button{flex:1}}
 </style></head>
 <body>
 <header class="sitehead" id="home"><div class="wrap nav"><a href="#home" class="brand" aria-label="247s home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>247s<span class="brand-dot">.</span></a><nav class="navlinks" aria-label="주 메뉴"><a href="#products">Products</a><a href="#updates">Updates</a><a href="#about">About</a></nav></div></header>
@@ -41,7 +30,7 @@
 </section>
 <section id="updates" class="updates"><div class="wrap updates-grid"><h2>Release notes.</h2><div class="release-list"><article class="release"><time>2026.12.09</time><div><h3>TrailerSaver for Windows 1.0</h3><p>Windows 10/11 x64 설치 파일 공개.</p></div></article><article class="release"><time>2026.11</time><div><h3>TrailerSaver · Next version</h3><p>영화 예고편 사이에 뮤직비디오 미리보기 재생 기능.</p></div></article><article class="release"><time>2026.10.11</time><div><h3>TrailerSaver 1.1</h3><p>첫 공개.</p></div></article></div></div></section>
 </main>
-<footer class="sitefoot" id="about"><div class="wrap"><div class="footrow"><div><a href="#home" class="brand" aria-label="247s home"><span>247s<span class="brand-dot">.</span></span></a><p>Small software. Made with care.</p></div><nav class="footnav" aria-label="하단 메뉴"><a href="#products">Products</a><a href="#updates">Updates</a><a class="foot-button" id="platform-install" href="#downloads">Install help</a><button type="button" id="analytics-settings" aria-controls="analytics-choice" hidden>통계 설정</button></nav></div><div class="footbottom"><span>© 2026 247s</span><span class="prototype-note">제품 이미지 및 출시 예정 기능은 콘셉트입니다.</span></div></div></footer>
+<footer class="sitefoot" id="about"><div class="wrap"><div class="footrow"><div><a href="#home" class="brand" aria-label="247s home"><span>247s<span class="brand-dot">.</span></span></a><p>Small software. Made with care.</p></div><nav class="footnav" aria-label="하단 메뉴"><a href="#products">Products</a><a href="#updates">Updates</a><a class="foot-button" id="platform-install" href="#downloads">Install help</a></nav></div><div class="footbottom"><span>© 2026 247s</span><span class="prototype-note">제품 이미지 및 출시 예정 기능은 콘셉트입니다.</span></div></div></footer>
 <script>
 (() => {
   // Client-side only. UA data is a hint, never the sole download choice.
@@ -74,90 +63,51 @@
   byId('platform-install').href = byId(details.install).href;
 })();
 </script>
-<aside id="analytics-choice" aria-label="방문 통계 설정" hidden>
-  <div class="wrap">
-    <p>방문 수와 다운로드 클릭을 분석하기 위해 Google 애널리틱스 쿠키를 사용해도 될까요? 거부해도 다운로드할 수 있습니다.</p>
-    <div role="group" aria-label="통계 쿠키">
-      <button type="button" id="analytics-deny">거부</button>
-      <button type="button" id="analytics-allow">허용</button>
-    </div>
-  </div>
-</aside>
 <script>
 (() => {
   if (location.protocol !== 'https:' || location.hostname !== '247s.app') return;
   const container = 'GTM-TNVJR4GT';
   const destination = 'G-RFKKBGDNMQ';
-  const key = '247s.analytics.v1';
   const byId = id => document.getElementById(id);
-  const panel = byId('analytics-choice');
-  const settings = byId('analytics-settings');
-  const allow = byId('analytics-allow');
-  const deny = byId('analytics-deny');
-  let loaded = false;
-  let preference = null;
-  try { preference = localStorage.getItem(key); } catch { /* Current page only. */ }
 
+  // Expire only the previous GA4 cookies, without reading their values.
+  try {
+    for (const name of ['_ga', '_ga_' + destination.slice(2)]) {
+      document.cookie = name + '=; Max-Age=0; Path=/; Domain=247s.app; Secure';
+    }
+  } catch { /* Cookies may be blocked. */ }
+
+  // Honor existing opt-outs. Do not record new preferences or identifiers.
+  try {
+    const key = '247s.analytics.v1';
+    const previous = localStorage.getItem(key);
+    if (previous === 'denied') return;
+    if (previous !== null) localStorage.removeItem(key);
+  } catch { /* Storage may be blocked. */ }
+
+  window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
 
-  function start() {
-    if (loaded) {
-      if (window['ga-disable-' + destination]) {
-        window['ga-disable-' + destination] = false;
-        gtag('consent', 'update', { analytics_storage: 'granted' });
-      }
-      return;
-    }
-    loaded = true;
-    window.dataLayer = window.dataLayer || [];
-    gtag('consent', 'default', {
-      analytics_storage: 'denied', ad_storage: 'denied',
-      ad_user_data: 'denied', ad_personalization: 'denied'
-    });
-    gtag('consent', 'update', { analytics_storage: 'granted' });
-    // The published container configures GA4 and sends the page view.
-    window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + container;
-    document.head.appendChild(tag);
-  }
-
-  function choose(value) {
-    preference = value;
-    let saved = false;
-    try {
-      localStorage.setItem(key, value);
-      saved = true;
-    } catch { /* Current page only. */ }
-    panel.hidden = true;
-    if (value === 'granted') {
-      start();
-    } else if (loaded) {
-      window['ga-disable-' + destination] = true;
-      gtag('consent', 'update', { analytics_storage: 'denied' });
-      // Unload the running container. On the next load it stays blocked.
-      if (saved) location.reload();
-    }
-  }
-
-  function showSettings() {
-    allow.setAttribute('aria-pressed', String(preference === 'granted'));
-    deny.setAttribute('aria-pressed', String(preference === 'denied'));
-    panel.hidden = false;
-    deny.focus({ preventScroll: true });
-  }
-
-  settings.hidden = false;
-  settings.addEventListener('click', showSettings);
-  allow.addEventListener('click', () => choose('granted'));
-  deny.addEventListener('click', () => choose('denied'));
-  if (preference === 'granted') start();
-  else if (preference !== 'denied') panel.hidden = false;
+  // The published container provides GA4 configuration and the page view.
+  // Deny storage before GTM initializes, with no later consent upgrade.
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied'
+  });
+  gtag('set', 'ads_data_redaction', true);
+  window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + container;
+  document.head.appendChild(tag);
 
   // Resolve the installer by target URL after the page selects the desktop OS.
   document.addEventListener('click', event => {
-    if (preference !== 'granted' || event.defaultPrevented) return;
+    if (event.defaultPrevented) return;
     const link = event.target.closest('a#hero-download, a#mac-dmg, a#windows-exe');
     if (!link) return;
     const mac = link.href === byId('mac-dmg').href;
